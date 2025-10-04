@@ -1,0 +1,20 @@
+procedure quilt {
+    map_insert(config:ferium:overrides, 
+      "p7dR8mSH", ModIdentifier:ModrinthProject("qvIfYCYJ")
+    );
+}
+
+procedure sinytra {
+    map_insert(config:ferium:overrides, 
+      "p7dR8mSH", ModIdentifier:ModrinthProject("Aqlf1Shp")
+    );
+
+    vec_push(config:ferium:mods, 
+      Mod:new(
+        "Connector Extras",
+        ModIdentifier:ModrinthProject("FYpiwiBR"),
+        [],
+        false
+      )
+    );
+}
